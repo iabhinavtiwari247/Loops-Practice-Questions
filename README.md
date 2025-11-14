@@ -1,1 +1,2 @@
-# Loops-Practice-Questions-
+# Loops-Practice-Questions
+-( Total Questions : 30 )
